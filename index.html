@@ -1,90 +1,126 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>BarberShop</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title id="pageTitle">BarberShop</title>
 </head>
+
 <body>
-    <div class="home__body">
-    
-    
-      
-    <header class="home__nav">
-          <div class="menu-hamburguesa">
-    <input type="checkbox" id="menu-toggle">
-    <label for="menu-toggle" class="hamburger">
-        <span></span>
-        <span></span>
-        <span></span>
-    </label>
-     <nav class="sidebar">
-        <ul>
-            <li><a href="#">Inicio</a></li>
-            <li><a href="#">Servicios</a></li>
-            <li><a href="#">Proyectos</a></li>
-            <li><a href="#">Contacto</a></li>
-        </ul>
-    </nav>
+
+<div class="home__body">
+
+<header id="inicio" class="home__nav">
+
+<div class="menu-hamburguesa">
+<input type="checkbox" id="menu-toggle">
+
+<label for="menu-toggle" class="hamburger">
+<span></span>
+<span></span>
+<span></span>
+</label>
+
+<nav class="sidebar">
+<ul>
+<li><a href="#">Inicio</a></li>
+<li><a href="#">Servicios</a></li>
+<li><a href="#">Proyectos</a></li>
+<li><a href="#">Contacto</a></li>
+</ul>
+</nav>
 </div>
-        <img src="./assets/logoBanner.png" alt="logo1">
-        <div class="home__nav__text">
-            <p class="home__text">Inicio</p>
-            <p class="home__text">Servicios</p>
-            <p class="home__text">Contactame</p>
-        </div>
-            <button>Reserva Ahora</button>
-    </header>
-  
-        <div class="home__banner">
-            <img src="https://cdn.pixabay.com/photo/2020/05/24/02/00/barber-shop-5212059_1280.jpg" alt="banner">
-            <img src="./assets/logo.png" alt="logo" class="home__logo">
+
+<img id="logoNav" src="./assets/logoBanner.png" alt="logo1">
+
+<div class="home__nav__text">
+<a href="#inicio" class="home__text">Inicio</a>
+<a href="#servicios" class="home__text">Servicios</a>
+<a href="#contactame" class="home__text">Contactame</a>
 </div>
-    </div>
-    <div class="services">
-    <h4> Otros tratamientos </h4>
-    <h2 class="services__title">SERVICIOS</h2>
-    
+<a href="#Calendar">
+<button  id="btnReserva">Reserva Ahora</button>
+</a>
+</header>
 
-    <div class="services-container">
-      <div class="service-card">
-        <div class="icon"><img src="assets/peluqueria.png" alt="tijeras" > </div>
-         <h3 class="services__subtitle">CORTE Y ARREGLO DE BARBA</h3>
-        <p>Corte de cabello y perfilado de barba con precisión, para que salgas con un estilo limpio y definido.</p>
-      </div>
+<div class="home__banner">
+<img id="bannerImg" src="https://cdn.pixabay.com/photo/2020/05/24/02/00/barber-shop-5212059_1280.jpg" alt="banner">
+<img id="logoPrincipal" src="./assets/logo.png" alt="logo" class="home__logo">
+</div>
 
-      <div class="service-card">
-        <div class="icon"> <img src="/assets/herramienta.png" alt="maquina"></div>
-        <h3>AFEITADO CLÁSICO</h3>
-        <p>Un afeitado tradicional con toalla caliente y navaja, pensado para una experiencia relajante y profesional.</p>
-      </div>
+</div>
 
-      <div class="service-card">
-        <div class="icon"><img src="/assets/barba.png" alt="barba"></div>
-        <h3>DISEÑO DE BARBA</h3>
-        <p>Moldeo, recorte y definición de barba según tu rostro. Cada detalle cuenta para lograr el mejor resultado.</p>
-      </div>
 
-      <div class="service-card">
-        <div class="icon"><img src="/assets/bigote (1).png" alt="bigote"></div> 
-        <h3>PACK COMPLETO</h3>
-        <p>Incluye corte, afeitado y estilizado. El servicio ideal si querés salir totalmente renovado.</p>
-      </div>
-  </div> 
- </div>
- <div class="calendly-container">
-        <h1>Reserva una cita</h1>
-        <p>Elige el horario que mejor te convenga para agendar nuestra reunión:</p>
-        
-        
-        <iframe src="https://calendly.com/castellanosluciano18/30min" width="100%" height="700" frameborder="0"></iframe>
-    </div>
+<div class="services">
 
-    <a href="https://wa.me/1234567890" target="_blank" class="message__button">
-        <img src="https://img.icons8.com/color/48/whatsapp.png" alt="WhatsApp" style="width: 30px; height: 30px;">
-    </a>
+<h4>Otros tratamientos</h4>
+<h2 id="servicios" class="services__title">SERVICIOS</h2>
 
-  <footer>
+<div class="services-container">
+
+<div class="service-card">
+<div class="icon">
+<img src="assets/peluqueria.png" alt="tijeras">
+</div>
+<h3 class="services__subtitle">CORTE Y ARREGLO DE BARBA</h3>
+<p>
+Corte de cabello y perfilado de barba con precisión, para que salgas con un estilo limpio y definido.
+</p>
+</div>
+
+<div class="service-card">
+<div class="icon">
+<img src="/assets/herramienta.png" alt="maquina">
+</div>
+<h3>AFEITADO CLÁSICO</h3>
+<p>
+Un afeitado tradicional con toalla caliente y navaja, pensado para una experiencia relajante y profesional.
+</p>
+</div>
+
+<div class="service-card">
+<div class="icon">
+<img src="/assets/barba.png" alt="barba">
+</div>
+<h3>DISEÑO DE BARBA</h3>
+<p>
+Moldeo, recorte y definición de barba según tu rostro. Cada detalle cuenta para lograr el mejor resultado.
+</p>
+</div>
+
+<div class="service-card">
+<div class="icon">
+<img src="/assets/bigote (1).png" alt="bigote">
+</div>
+<h3>PACK COMPLETO</h3>
+<p>
+Incluye corte, afeitado y estilizado. El servicio ideal si querés salir totalmente renovado.
+</p>
+</div>
+
+</div>
+</div>
+
+
+<div id="Calendar" class="calendly-container">
+
+<h1>Reserva una cita</h1>
+
+<p>
+Elige el horario que mejor te convenga para agendar nuestra reunión:
+</p>
+
+<iframe
+id="calendlyFrame"
+src="https://calendly.com/castellanosluciano18/30min"
+width="100%"
+height="700"
+frameborder="0"
+title="Calendly scheduling widget">
+</iframe>
+
+</div>
+<footer id="contactame">
     <div class="contact-section">
     <h2>Contacto</h2>
     <p class="subtitle">
@@ -95,39 +131,81 @@
 
         <div class="contact-item">
             <img src="./assets/icon location.png" alt="location">
-            <h4>DIRECCION</h4>
-            <p class="contact-text">304 North Cardinal St.<br> Dorchester Center, MA 02124</p>
+            <h4>DIRECCIÓN</h4>
+            <p class="contact-text" id="direccion"></p>
         </div>
 
         <div class="contact-item">
             <img src="./assets/icon envelope.png" alt="mail">
             <h4>EMAIL</h4>
-            <p class="contact-text">info@company.com</p>
+            <p class="contact-text" id="email"></p>
         </div>
 
         <div class="contact-item">
             <img src="./assets/icon phone.png" alt="phone">
             <h4>NÚMERO DE CONTACTO</h4>
-            <p class="contact-text">(+63) 555 1212<br>(+63) 555 1212</p>
+            <p class="contact-text" id="telefono"></p>
         </div>
 
         <div class="contact-item">
             <img src="./assets/icon clock.png" alt="clock">
             <h4>HORARIO</h4>
-            <p class="contact-text">Mon - Fri: 10am - 6pm<br>Sat - Sun: 10am - 6pm</p>
+            <p class="contact-text" id="horario"></p>
         </div>
 
     </div>
 
     <div class="separator"></div>
 
-    <p class="footer-copy">© Copyright Barbershop 2025</p>
+    <p class="footer-copy" id="copyright"></p>
     <p>Creado por <a class="credits" href="#">Luciano Castellanos💚</a></p>
-
+</div>
 
   </footer>
+
+<a
+id="whatsappBtn"
+href="https://wa.me/1234567890"
+target="_blank"
+rel="noopener noreferrer"
+class="message__button">
+
+
+<img
+src="https://img.icons8.com/color/48/whatsapp.png"
+alt="WhatsApp"
+class="whatsapp-icon">
+
+</a>
+
+
+<script src="config.js"></script>
+
+<script>
+
+document.getElementById("pageTitle").innerText = barberia.nombre
+
+document.getElementById("logoNav").src = barberia.logoNav
+document.getElementById("logoPrincipal").src = barberia.logoPrincipal
+document.getElementById("bannerImg").src = barberia.banner
+
+document.getElementById("calendlyFrame").src = barberia.calendly
+document.getElementById("whatsappBtn").href =
+"https://wa.me/" + barberia.telefono
+
+document.getElementById("direccion").innerHTML = barberia.direccion
+document.getElementById("email").innerHTML = barberia.email
+document.getElementById("telefono").innerHTML = barberia.telefono
+document.getElementById("horario").innerHTML = barberia.horario
+document.getElementById("copyright").innerHTML = barberia.copyright
+</script>
+<script src="script.js"></script>
 </body>
 <style>
+    a{
+text-decoration: none;
+color: inherit;
+}
 body {
   margin: 0;
   padding: 0;
@@ -778,7 +856,9 @@ p {
 #menu-toggle:checked ~ .sidebar {
     left: 0;
 }
-
+html{
+scroll-behavior: smooth;
+}
 .sidebar ul {
     list-style: none;
     padding: 0;
@@ -814,5 +894,11 @@ p {
   text-decoration: none;
   color: black;
   font-weight: bold;}
+</style>
+<style>
+.whatsapp-icon {
+  width: 30px;
+  height: 30px;
+}
 </style>
 </html> 
